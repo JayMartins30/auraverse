@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraVerse - Perfume & Fashion</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo"><img src="./images/image.png" alt="auraverse icon"> <a href="index.html">AuraVerse</a></h1>
+        <nav>
+           <a href="#Home" class="active">Home</a>
+           <a href="perfume.html">Perfumes</a>
+           <a href="clothing.html">Clothing</a>
+           <a href="#about">About</a>
+           <a href="#contact">Contact</a>
+        </nav>
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero" id="Home">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="./images/perfume vid.mp4" type="video/mp4">
+            <img src="images/perfumes9.jpg" alt="perfume" class="hero-fallback">
+        </video>
+
+        
+
+        <div class="hero-content">
+            <h1>Elegance & Expression</h1>
+            <p>Discover fragrance and fashion that define who you are.</p>
+            <div class="cta-buttons">
+                <a href="perfume.html" class="btn gold">Explore Perfumes</a>
+                <a href="clothing.html" class="btn light">Shop clothing</a>
+            </div>
+        </div>
+    </section>
+
+     <div class="welcome-text hidden" id="welcomeText">
+        <div class="hidden slide-left">
+             <h2>Welcome to <span class="shimmer">AuraVerse</span></h2>
+             <h3>Where Fragrance Meets Fashion</h3>
+             <p><strong><a href="index.html">AuraVerse</a></strong> is a fusion of fragrance and fashion — a universe where styles meets scents to define your identity.
+              We believe that elegance isn’t just what you wear or the fragrance you choose — it’s the energy you carry.</p>
+
+             <p>Each creation within <strong><a href="index.html">AuraVerse</a></strong>  is thoughtfully designed to evoke emotion, confidence, and presence.
+               From our <strong><a href="perfume.html">AromaMuse</a></strong> perfume line — capturing stories through scents — to <strong><a href="clothing.html">UrbanEase</a></strong> clothing — where comfort meets sophistication — we craft experiences that let you express every version of yourself.</p>
+        </div>
+        <div class="image hidden slide-right">
+            <img src="images/image.png" alt="AuraVerse photo" class="shimmer">
+        </div>
+     </div>
+
+         
+        
+      <div class="heading hidden slide-right" > 
+        <h1>Our Creation</h1>
+      </div>
+
+
+    <section class="intro hidden slide-left">
+        <div class="intro-box perfume">
+           <h2>AromaMuse</h2>
+           <p>Where luxury meets individuality — immerse yourself in scents crafted to captivate the senses.</p>
+           <a href="perfume.html" class="btn small">Discover</a>
+       </div>
+       <div class="intro-box clothing">
+          <h2>UrbanEase</h2>
+          <p>Effortless fashion for every season — designed for confidence, comfort, and creativity.</p>
+          <a href="clothing.html" class="btn small">Shop Now</a>
+       </div>
+  </section>
+
+
+  <section id="about" class="about hidden slide-right">
+       <h2>About AuraVerse</h2>
+       <p>We blend fragrance and fashion into one lifestyle. AuraVerse is a modern brand designed to help you express your individuality through scent and style — from elegant perfumes to contemporary clothing.</p>
+  </section>
+  
+  <section class="mission hidden slide-left" id="mission">
+    <h2>Our Mission</h2>
+    <p>Our's is to inspire individuality through the harmony of luxury, creativity, and authenticity.
+      Whether through a subtle fragrance that turns heads or a timeless outfit that speaks for you, AuraVerse is more than a brand — it’s a statement of who you are.</p>
+
+  </section>
+
+  
+  <footer>
+     <div id="contact" class="hidden">
+         <p>Contact us: <a href="mailto:hello@auraverse.com">hello@auraverse.com</a></p>
+         <p>Follow us: <a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">TikTok</a></p>
+      </div>
+      <p>© 2025 AuraVerse. All Rights Reserved.</p>
+      <p>Built with 🤍 and codes @ <a href="https://martinsedem.vercel.app" style="font-style: oblique;" >Jay Martins</a></p>
+  </footer>
+
+   
+    <script src="JS/main.js"></script>
+</body>
+</html>

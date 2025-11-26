@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UrbanEase — Clothing by AuraVerse</title>
+  <link rel="stylesheet" href="css/clothing.css">
+  <link rel="stylesheet" href="CSS/cart.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo" >UrbanEase</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="perfume.html">Perfumes</a>
+      <a href="#Home" class="active">Clothing</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="#" class="cart-icon" onclick="toggleCart()">🛒</a>
+    </nav>
+    <div class="burger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  
+  <section class="hero-slideshow" id="Home">
+    <div class="slides">
+        <img src="images/cloth-1716632_640.jpg" alt="fashion style 1" class="active">
+        <img src="images/isolated-3021541_640.webp" alt="fashion style 2">
+        <img src="images/sweatshirts-428607_640.jpg" alt="fashion style 3">
+    </div>
+    <div class="overlay"></div>
+    <div class="hero-content" >
+      <h1>Styles That Speaks Confidence</h1>
+      <p> Discover timeless designs that define modern elegance, effortless fashion for every mood and season.</p>
+    </div>
+  </section>
+
+  
+  <main class="clothing-section">
+    <h2>Our Collections</h2>
+
+    <div class="category-buttons">
+      <button class="category-btn active" data-category="all">All</button>
+      <button class="category-btn " data-category="male">Male</button>
+      <button class="category-btn " data-category="female">Female</button>
+      <button class="category-btn " data-category="unisex">Unisex</button>
+    </div>
+
+    <div class="filter-bar">
+  <input 
+    type="text" 
+    id="searchInput" 
+    placeholder="Search for styles..."
+    onkeyup="filterProducts()"
+  >
+
+  <select id="sortSelect" onchange="sortProducts()">
+    <option value="default">Sort By</option>
+    <option value="low-high">Price: Low → High</option>
+    <option value="high-low">Price: High → Low</option>
+    <option value="a-z">Name: A → Z</option>
+    <option value="z-a">Name: Z → A</option>
+  </select>
+
+</div>
+
+    <div class="product-grid" id="clothing-products">
+      <!-- Products loaded by JS -->
+    </div>
+  </main>
+
+  
+  <section id="about" class="about">
+    <h2>About UrbanEase</h2>
+    <p>UrbanEase combines comfort, confidence, and creativity in fashion.  
+    Every outfit is designed to make you stand out effortlessly, no matter the occasion.</p>
+  </section>
+
+  
+  <footer>
+    <div id="contact">
+      <p>Contact us: <a href="mailto:hello@auraverse.com">hello@auraverse.com</a></p>
+      <p>Follow us: Instagram | Facebook | TikTok</p>
+    </div>
+    <p>© 2025 UrbanEase. All Rights Reserved.</p>
+  </footer>
+
+  <!-- CART OVERLAY -->
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart-container">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: <span id="cartTotal">$0.00</span></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+</div>
+
+  <script src="./JS/cart.js"></script>
+    <script src="JS/clothing.js"></script>
+</body>
+</html>

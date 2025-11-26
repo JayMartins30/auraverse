@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AromaMuse  — Perfumes by AuraVerse</title>
+    <link rel="stylesheet" href="CSS/perfume.css">
+    <link rel="stylesheet" href="CSS/cart.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">AromaMuse</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#Home" class="active">Perfumes</a>
+            <a href="clothing.html">Clothing</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#" class="cart-icon" onclick="toggleCart()">🛒</a>
+        </nav>
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero-slideshow" id="Home">
+       <div class="slides">
+          <img src="./images/perfume-7639483_640.jpg" alt="Luxury Perfume 1" class="active">
+          <img src="./images/perfume-2142824_640.jpg" alt="Luxury Perfume 2">
+          <img src="./images/perfumes9.jpg" alt="Luxury Perfume 3">
+       </div>
+      <div class="overlay"></div>
+      <div class="hero-content">
+         <h1>Fragrance That Defines You</h1>
+         <p>Indulge in the essence of luxury for your soul and story.</p>
+      </div>
+   </section>
+
+
+
+    <main class="perfume-section">
+        <h2>Our Signature Collections</h2>
+        <div class="product-grid" id="perfume-products">
+            <!--products will be loaded by js-->
+        </div>
+    </main>
+
+    <section id="about" class="about">
+        <h2>About AromaMuse</h2>
+        <p>Each fragrance is a story — from romantic florals to bold woods. We craft perfumes that defines elegance and individuality, inspired by the world's most luxurious scents. </p>
+    </section>
+
+    <footer>
+        <div id="contact">
+            <p>Contact us: <a href="mailto:hello@auraverse.com">hello@auraverse.com</a></p>
+            <p>Follow us: Facebook | Instagram | TikTok</p>
+        </div>
+
+        <p>© 2025 AromaMuse. All Rights Reserved.</p>
+    </footer>
+
+    <!-- CART OVERLAY -->
+<div class="cart-overlay" id="cartOverlay">
+  <div class="cart-container">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCart">✕</button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-footer">
+      <p>Total: <span id="cartTotal">$0.00</span></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+</div>
+
+
+<div id="checkout-popup" class="checkout-popup">
+  <div class="checkout-content">
+    <h2>Checkout</h2>
+    <form id="checkout-form">
+      <label for="custName">Full Name</label>
+      <input type="text" id="custName" placeholder="Enter your name" required>
+
+      <label for="custEmail">Email</label>
+      <input type="email" id="custEmail" placeholder="Enter your email" required>
+
+      <label for="custAddress">Address</label>
+      <textarea id="custAddress" placeholder="Enter your address" required></textarea>
+
+      <div class="popup-actions">
+        <button type="submit" class="confirm-btn">Confirm Order</button>
+        <button type="button" id="cancelCheckout" class="cancel-btn">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+
+<script src="JS/cart.js"></script>
+    <script src="JS/perfume.js"></script>
+</body>
+</html>
